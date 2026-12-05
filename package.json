@@ -3,6 +3,9 @@
   "private": true,
   "description": "Jake Foraker's personal website",
   "version": "0.1.0",
+  "engines": {
+    "node": "22.x"
+  },
   "author": "Jake Foraker",
   "bugs": {
     "url": "https://github.com/jakeforaker/jakeforaker.com/issues"
